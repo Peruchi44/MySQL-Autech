@@ -37,6 +37,6 @@ create table matriculas (
     semestre varchar(10),
     nota decimal(4,2),
     constraint fk_mat_aluno foreign key (id_aluno) references alunos (id_aluno),
-    constraint fk_mat_disciplina foreing key (id_disciplina) references disciplinas (id_disciplina),
+    constraint fk_mat_disciplina foreign key (id_disciplina) references disciplinas (id_disciplina),
     constraint pk_matricula primary key (id_aluno, id_disciplina, semestre) 
 );
